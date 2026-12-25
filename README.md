@@ -1,16 +1,20 @@
-# Hola, soy Álvaro La Porta 👋
+# Álvaro La Porta
 
-Estudio Ingeniería en Sistemas de Información en la UTN Facultad Regional Córdoba. Me interesa el desarrollo backend, especialmente diseñar APIs, modelar datos y escribir pruebas que ayuden a mantener el código.
+Estudiante de tercer año de Ingeniería en Sistemas de Información en la UTN Facultad Regional Córdoba. Me interesan el desarrollo web, la arquitectura de software y la seguridad de aplicaciones.
 
-## Proyectos
+Córdoba Capital, Argentina · Busco mi primera **pasantía part-time en tecnología**, presencial en Córdoba o remota.
 
-- **Plataforma de debates y votaciones · Proyecto académico grupal.** Desarrollamos en equipo una API REST con Java 17 y Spring Boot para gestionar debates, participantes y votaciones. Usamos PostgreSQL para los datos y Keycloak para el acceso por roles.
-- **Sistema de gestión hotelera · Proyecto personal en desarrollo.** Estoy construyendo una aplicación de escritorio con Python, PySide6 y SQLite para gestionar habitaciones, reservas y cobros. El plano interactivo permite consultar las habitaciones de cada piso.
+[LinkedIn](https://www.linkedin.com/in/alvaro-gaspar-la-porta/)
+
+## Proyectos destacados
+
+- **[Plataforma de debates y votaciones](https://github.com/AlvaroLaPorta/Trabajo-Practico-Backend)** — Proyecto académico grupal con microservicios, APIs REST, gestión de debates, votaciones y control de acceso por roles. Java, Spring Boot, PostgreSQL, Redis y Keycloak.
+- **[Sistema de gestión de viandas](https://github.com/AlvaroLaPorta/Sistema-gestion-viandas)** — Aplicación full-stack para gestionar pedidos, catálogo, cupos diarios y permisos de usuarios. React, Node.js, Express y SQLite.
+- **[Diseño de sistemas: recepción de documentación](https://github.com/AlvaroLaPorta/PPAI_DSI)** — Proyecto académico grupal que aplica el patrón State al ciclo de vida de documentos, con trazabilidad y pruebas automatizadas. Java, Spring Boot y JPA/Hibernate.
 
 ## Tecnologías
 
-- **Backend y lenguajes:** Java, Spring Boot, Python, JavaScript, TypeScript, Node.js y Express.
-- **Web:** HTML, CSS y React.
-- **Datos y herramientas:** SQL, PostgreSQL, MySQL, SQLite, Redis, Git y Docker Compose.
-
-Busco mi primera **pasantía part-time en backend o automatización**, en Córdoba Capital o en modalidad remota.
+- **Lenguajes y web:** Java, Python, JavaScript, TypeScript, HTML y CSS.
+- **Desarrollo:** React, Node.js, Express, Spring Boot y APIs REST.
+- **Datos:** SQL, PostgreSQL, MySQL, SQLite, Redis y Supabase.
+- **Herramientas e infraestructura:** Git, GitHub, Linux, Docker, Docker Compose y AWS.

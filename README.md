@@ -1,27 +1,39 @@
 # Álvaro La Porta
 
-Estudiante de Ingeniería en Sistemas de Información en la UTN Facultad Regional Córdoba (próximo a cursar cuarto año en 2027). Me interesan el desarrollo web, la arquitectura de software, la seguridad de aplicaciones y la automatización de procesos.
+**Backend y automatización de procesos** · Ingeniería en Sistemas de Información en la UTN FRC
 
-Córdoba Capital, Argentina · Busco mi primera **pasantía part-time en tecnología**, presencial en Córdoba o remota.
+Desarrollo APIs y automatizaciones para resolver tareas cotidianas, desde coordinar un pedido por WhatsApp hasta extender una estadía en recepción. Me interesa diseñar sistemas que sepan cuándo pedir una confirmación y cómo evitar operaciones duplicadas.
 
-[LinkedIn](https://www.linkedin.com/in/alvaro-gaspar-la-porta/)
+Busco mi primera **pasantía part-time** en Córdoba Capital o en modalidad remota. [Contactame por LinkedIn](https://www.linkedin.com/in/alvaro-gaspar-la-porta/)
 
 ## Proyectos destacados
 
-- **E-commerce de mates (proyecto grupal)** — Desarrollo de una tienda online con catálogo, carrito, gestión de pedidos e inventario y panel administrativo. React, Node.js, Express, PostgreSQL/Supabase y AWS.
-- **[Plataforma de debates y votaciones](https://github.com/AlvaroLaPorta/Trabajo-Practico-Backend)** — Proyecto académico grupal con microservicios, APIs REST, gestión de debates, votaciones y control de acceso por roles. Java, Spring Boot, PostgreSQL, Redis y Keycloak.
-- **[Sistema de gestión de viandas](https://github.com/AlvaroLaPorta/Sistema-gestion-viandas)** — Aplicación full-stack para gestionar pedidos, catálogo, cupos diarios y permisos de usuarios. React, Node.js, Express y SQLite.
-- **[Diseño de sistemas: recepción de documentación](https://github.com/AlvaroLaPorta/PPAI_DSI)** — Proyecto académico grupal que aplica el patrón State al ciclo de vida de documentos, con trazabilidad y pruebas automatizadas. Java, Spring Boot y JPA/Hibernate.
-- **Sistema de gestión hotelera (en desarrollo)** — Aplicación de escritorio para gestionar la ocupación, habitaciones, huéspedes e historial de estadías, con planos interactivos. Electron, React, Node.js y SQLite. Actualmente estoy mejorando el sistema para poder presentarlo en mi portfolio.
+### Encontrarte Infusiones · Pedidos por WhatsApp
 
-## Agentes y automatizaciones con n8n
+[Agente de pedidos](https://github.com/AlvaroLaPorta/agentes-pagina-mate) · [Código de la demo local](https://github.com/AlvaroLaPorta/agentes-pagina-mate/blob/main/scripts/demo-local.ts)
 
-- **Gestión hotelera:** agente para gestionar estadías.
-- **E-commerce:** agente para gestionar pedidos minoristas de la tienda de mates.
+Participé en el desarrollo de una tienda de mates con catálogo, carrito y panel de administración. Al registrar un pedido, la tienda reserva el stock por 24 horas. El comprador continúa por WhatsApp para coordinar el pago y la entrega.
 
-## Tecnologías
+Desarrollé un agente en **TypeScript** que verifica que el pedido corresponda al teléfono del comprador, revisa el comprobante y señala diferencias de monto. El administrador aprueba la transferencia. Para evitar que un reintento registre dos veces el mismo cobro, la API recibe una clave de idempotencia.
 
-- **Lenguajes y web:** Java, Python, JavaScript, TypeScript, HTML y CSS.
-- **Desarrollo:** React, Node.js, Express, Spring Boot, Electron y APIs REST.
-- **Datos:** SQL, PostgreSQL, MySQL, SQLite, Redis y Supabase.
-- **Herramientas e infraestructura:** Git, GitHub, Linux, Docker, Docker Compose, AWS y n8n (automatización de flujos de trabajo).
+La demo local simula tres recorridos con datos de prueba y sin servicios externos. Podés seguir un envío, un reclamo y un retiro en el local con `npm run demo` después de instalar las dependencias.
+
+**Tecnologías** · TypeScript, Node.js, WhatsApp Cloud API, React, Express, PostgreSQL en Supabase y AWS.
+
+### Hotel Karim · Recepción y gestión de estadías
+
+[Aplicación de escritorio](https://github.com/AlvaroLaPorta/Hotel-proyecto) · [Agente de recepción](https://github.com/AlvaroLaPorta/agente-hotel) · [Flujo de n8n](https://github.com/AlvaroLaPorta/agente-hotel/blob/main/workflows/agente-hotel-karim.json)
+
+Desarrollé una aplicación de escritorio para que recepción pueda consultar la ocupación en los planos de dos pisos, ver próximas salidas y revisar el historial de huéspedes sin conexión a internet.
+
+Conecté un agente de **n8n** a la API REST local. Si un huésped quiere quedarse una noche más, el agente resume la habitación y las fechas, pide confirmación y solicita la ampliación. Si la API detecta un cruce con otra estadía, el agente informa el conflicto y vuelve a consultar a recepción.
+
+**Tecnologías** · n8n, Electron, React, Node.js, Express y SQLite.
+
+## Otros proyectos
+
+| Proyecto | Enfoque técnico |
+| --- | --- |
+| [Debates y votaciones](https://github.com/AlvaroLaPorta/Trabajo-Practico-Backend) | Microservicios con Spring Boot, permisos por rol con Keycloak e integración con PostgreSQL y Redis. |
+| [Gestión de viandas](https://github.com/AlvaroLaPorta/Sistema-gestion-viandas) | Catálogo, pedidos y control de cupos diarios con React, Express y SQLite. |
+| [Recepción de documentación](https://github.com/AlvaroLaPorta/PPAI_DSI) | Seguimiento de documentos con el patrón State y pruebas automatizadas en Java. |

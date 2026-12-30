@@ -1,39 +1,54 @@
 # Álvaro La Porta
 
-**Backend y automatización de procesos** · Ingeniería en Sistemas de Información en la UTN FRC
+**Backend, Cloud (AWS) y Automatización** · Ingeniería en Sistemas de Información en la UTN FRC *(4.º año en 2027)*
 
-Desarrollo APIs y automatizaciones para resolver tareas cotidianas, desde coordinar un pedido por WhatsApp hasta extender una estadía en recepción. Me interesa diseñar sistemas que sepan cuándo pedir una confirmación y cómo evitar operaciones duplicadas.
+Desarrollo APIs, servicios backend y automatizaciones orientadas a la operación diaria — desde microservicios en Java/Spring Boot hasta agentes de pedidos por WhatsApp y gestión hotelera offline. Me interesa diseñar sistemas que sepan cuándo pedir una confirmación humana y cómo evitar operaciones duplicadas.
 
-Busco mi primera **pasantía part-time** en Córdoba Capital o en modalidad remota. [Contactame por LinkedIn](https://www.linkedin.com/in/alvaro-gaspar-la-porta/)
+Trabajo en equipo con Git (ramas `feat/` y Pull Requests) y busco mi primera **pasantía part-time** en Córdoba Capital o en modalidad remota. [Contactame por LinkedIn](https://www.linkedin.com/in/alvaro-gaspar-la-porta/)
 
 ## Proyectos destacados
 
-### Encontrarte Infusiones · Pedidos por WhatsApp
+### Plataforma de debates y votaciones · Microservicios en Java
+
+[Repositorio](https://github.com/AlvaroLaPorta/Trabajo-Practico-Backend) · [Guía de Postman](https://github.com/AlvaroLaPorta/Trabajo-Practico-Backend/blob/main/postman/README.md)
+
+Backend colaborativo desarrollado para la UTN FRC con arquitectura de microservicios (`API Gateway`, `User Service`, `Debate Service` y `Voting Service`). Desarrollé e integré el microservicio **debate-service** (programación, inscripciones, mediadores y ciclo de vida).
+
+Cada servicio maneja su esquema en **PostgreSQL**; **Keycloak** gestiona autenticación y roles, **Redis** aplica rate limiting y estados de cuenta, y **Quartz** programa cambios de estado junto a eventos persistidos con reintentos, **Docker Compose** y pruebas de integración (`mvn verify`).
+
+**Tecnologías** · Java 17, Spring Boot, Spring Cloud Gateway, PostgreSQL, Redis, Keycloak, Quartz y Docker Compose.
+
+### Encontrarte Infusiones · E-commerce y Agente de Pedidos por WhatsApp
 
 [Agente de pedidos](https://github.com/AlvaroLaPorta/agentes-pagina-mate) · [Código de la demo local](https://github.com/AlvaroLaPorta/agentes-pagina-mate/blob/main/scripts/demo-local.ts)
 
-Participé en el desarrollo de una tienda de mates con catálogo, carrito y panel de administración. Al registrar un pedido, la tienda reserva el stock por 24 horas. El comprador continúa por WhatsApp para coordinar el pago y la entrega.
+En la tienda online (desarrollo colaborativo por ramas `feat/` y Pull Requests), trabajé en el módulo mayorista, notificaciones con **AWS SES**, distribución **CloudFront** dedicada para `/admin`, despliegue en **AWS Lambda / S3 / Secrets Manager** con **OIDC** y backups portables de **PostgreSQL 17**.
 
-Desarrollé un agente en **TypeScript** que verifica que el pedido corresponda al teléfono del comprador, revisa el comprobante y señala diferencias de monto. El administrador aprueba la transferencia. Para evitar que un reintento registre dos veces el mismo cobro, la API recibe una clave de idempotencia.
+Además desarrollé en **TypeScript / Node.js 22** un agente operativo sobre **WhatsApp Cloud API** con **DynamoDB** (*single-table*, GSI y TTL), máquina de estados con aprobación humana, cobros idempotentes (`Idempotency-Key` UUID v5), verificación **HMAC-SHA256** y protección anti-IDOR/SSRF. La demo local simula tres recorridos sin servicios externos ejecutando `npm run demo`.
 
-La demo local simula tres recorridos con datos de prueba y sin servicios externos. Podés seguir un envío, un reclamo y un retiro en el local con `npm run demo` después de instalar las dependencias.
-
-**Tecnologías** · TypeScript, Node.js, WhatsApp Cloud API, React, Express, PostgreSQL en Supabase y AWS.
+**Tecnologías** · TypeScript, Node.js, WhatsApp Cloud API, React, Express, PostgreSQL/Supabase y AWS (Lambda, DynamoDB, CloudFront, S3, SES, Secrets Manager).
 
 ### Hotel Karim · Recepción y gestión de estadías
 
 [Aplicación de escritorio](https://github.com/AlvaroLaPorta/Hotel-proyecto) · [Agente de recepción](https://github.com/AlvaroLaPorta/agente-hotel) · [Flujo de n8n](https://github.com/AlvaroLaPorta/agente-hotel/blob/main/workflows/agente-hotel-karim.json)
 
-Desarrollé una aplicación de escritorio para que recepción pueda consultar la ocupación en los planos de dos pisos, ver próximas salidas y revisar el historial de huéspedes sin conexión a internet.
+Migré el backend a **Node.js / Express + SQLite** y desarrollé una aplicación de escritorio offline (**Electron + React**) para que recepción consulte la ocupación en planos interactivos 2D/2.5D, gestione check-in grupal y revise el historial de huéspedes sin conexión a internet.
 
-Conecté un agente de **n8n** a la API REST local. Si un huésped quiere quedarse una noche más, el agente resume la habitación y las fechas, pide confirmación y solicita la ampliación. Si la API detecta un cruce con otra estadía, el agente informa el conflicto y vuelve a consultar a recepción.
+Conecté un agente en **n8n** a la API REST local: si un huésped solicita extender su estadía, el agente valida conflictos de superposición, resume la habitación y las fechas y pide confirmación humana antes de aplicar el cambio.
 
-**Tecnologías** · n8n, Electron, React, Node.js, Express y SQLite.
+**Tecnologías** · JavaScript, Electron, React, Node.js, Express, SQLite y n8n.
+
+## Stack técnico
+
+- **Lenguajes:** Java, TypeScript, JavaScript, SQL · Python *(base académica en Algoritmos y Estructuras de Datos)*
+- **Backend y arquitectura:** Spring Boot, Spring Cloud Gateway, Node.js, Express, APIs REST, microservicios, idempotencia, webhooks, JWT/OAuth2 (Keycloak) y RBAC
+- **Datos y persistencia:** PostgreSQL, MySQL, SQLite, Redis, DynamoDB y Supabase
+- **Cloud, DevOps y automatización:** AWS (Lambda, CloudFront, S3, SES, DynamoDB, Secrets Manager, OIDC), Docker Compose, Git/GitHub (`feat/` y PRs), Linux, Bash y n8n
+- **Frontend:** React, Tailwind CSS, Electron, HTML y CSS
 
 ## Otros proyectos
 
 | Proyecto | Enfoque técnico |
 | --- | --- |
-| [Debates y votaciones](https://github.com/AlvaroLaPorta/Trabajo-Practico-Backend) | Microservicios con Spring Boot, permisos por rol con Keycloak e integración con PostgreSQL y Redis. |
-| [Gestión de viandas](https://github.com/AlvaroLaPorta/Sistema-gestion-viandas) | Catálogo, pedidos y control de cupos diarios con React, Express y SQLite. |
 | [Recepción de documentación](https://github.com/AlvaroLaPorta/PPAI_DSI) | Seguimiento de documentos con el patrón State y pruebas automatizadas en Java. |
+| [Gestión de viandas](https://github.com/AlvaroLaPorta/Sistema-gestion-viandas) | Catálogo, pedidos y control de cupos diarios con React, Node.js, Express y SQLite. |
